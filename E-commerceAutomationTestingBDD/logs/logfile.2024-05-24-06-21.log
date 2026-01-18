@@ -1,0 +1,235 @@
+[INFO] 2024-05-24 06:21:00,469 utils.LoggerHandler info - Click on forget password button performed
+[INFO] 2024-05-24 06:21:00,954 utils.LoggerHandler info - Click on continue button performed
+[INFO] 2024-05-24 06:21:00,989 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:21:03,975 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:05,269 utils.LoggerHandler info - Click on Join free performed
+[INFO] 2024-05-24 06:21:05,295 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:21:05,502 utils.LoggerHandler info - Click on Next button performed
+[INFO] 2024-05-24 06:21:07,409 utils.LoggerHandler info - Click on Sign In Now performed
+[INFO] 2024-05-24 06:21:07,437 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:21:08,377 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:09,058 utils.LoggerHandler info - Click on Join Free performed
+[INFO] 2024-05-24 06:21:09,307 utils.LoggerHandler info - Value entered in Email
+[INFO] 2024-05-24 06:21:09,756 utils.LoggerHandler info - Javascript click on I agree checkbox performed
+[INFO] 2024-05-24 06:21:10,357 utils.LoggerHandler info - Click on next button performed
+[INFO] 2024-05-24 06:21:10,466 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:21:11,064 utils.LoggerHandler info - Click on Sign in performed
+[INFO] 2024-05-24 06:21:11,200 utils.LoggerHandler info - Value entered in Username
+[INFO] 2024-05-24 06:21:11,600 utils.LoggerHandler info - Value entered in Password
+[INFO] 2024-05-24 06:21:14,191 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:14,967 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:15,060 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:15,093 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:16,581 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:16,984 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:17,269 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:17,397 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:17,582 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:18,775 utils.LoggerHandler info - Click on buyer module on homepage performed
+[INFO] 2024-05-24 06:21:18,900 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:18,962 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:18,993 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:19,061 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:20,823 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:21,260 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:21,398 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:21,471 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:21,505 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:21,584 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:21,678 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:22,363 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:23,079 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:23,392 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:23,484 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:23,575 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:23,673 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:23,763 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:23,787 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:24,789 utils.LoggerHandler info - Click on woodworking machinery on on homepage performed
+[INFO] 2024-05-24 06:21:24,993 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:25,068 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:25,101 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:25,188 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:25,290 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:25,380 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:25,469 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:27,363 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:27,596 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:27,687 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:27,795 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:27,870 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:27,895 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:27,984 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:28,059 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:28,089 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:28,182 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,356 utils.LoggerHandler info - Click on plastic machinery on homepage performed
+[INFO] 2024-05-24 06:21:29,492 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,559 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,585 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,668 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,707 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,784 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,892 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:29,986 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:30,071 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:31,805 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:32,157 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:32,375 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,460 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,494 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,570 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,664 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,691 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,778 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,860 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,889 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:32,966 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,062 utils.LoggerHandler info - Click on metallic processing machinery on homepage performed
+[INFO] 2024-05-24 06:21:34,267 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,289 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,364 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,464 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,561 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,658 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,697 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,786 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,876 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,960 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:34,995 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:36,558 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:36,965 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:37,305 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,376 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,407 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,480 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,570 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,604 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,695 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,783 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,872 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:37,966 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:38,067 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:38,097 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:38,895 utils.LoggerHandler info - Click on mould on homepage performed
+[INFO] 2024-05-24 06:21:39,080 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,102 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,167 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,197 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,286 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,372 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,399 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,479 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,560 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,593 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,692 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,788 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:39,868 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:41,559 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:41,889 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:42,082 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,172 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,213 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,295 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,399 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,481 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,574 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,665 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,759 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,789 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,882 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:42,972 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:43,073 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:43,186 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:43,978 utils.LoggerHandler info - Click on laser on homepage performed
+[INFO] 2024-05-24 06:21:44,158 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,191 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,270 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,358 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,481 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,566 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,604 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,676 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,759 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,795 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,887 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:44,977 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:45,079 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:45,172 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:45,279 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:46,757 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:47,084 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:47,361 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:47,558 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:47,586 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:47,760 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:47,805 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:47,871 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:47,903 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:47,999 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,069 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,189 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,274 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,374 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,401 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,479 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,579 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:48,665 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:49,669 utils.LoggerHandler info - Click on casting and foreign on homepage performed
+[INFO] 2024-05-24 06:21:49,776 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:49,875 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,067 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,092 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,176 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,200 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,298 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,374 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,472 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,506 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,577 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,664 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,694 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,781 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,869 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:50,973 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:51,063 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:52,372 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:21:52,785 utils.LoggerHandler info - Click on product directory performed
+[INFO] 2024-05-24 06:21:53,102 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,185 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,286 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,389 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,481 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,595 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,679 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,781 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,891 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,961 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:53,989 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:54,176 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:54,263 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:54,287 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:54,370 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:54,460 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:54,572 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:54,691 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:55,665 utils.LoggerHandler info - Click on agricultural machinery on homepage performed
+[INFO] 2024-05-24 06:21:55,709 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:55,771 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:55,798 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:55,874 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:55,896 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:55,972 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,087 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,179 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,287 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,385 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,487 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,589 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,689 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,782 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,869 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:56,975 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:57,070 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:57,182 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:21:57,276 utils.LoggerHandler info - Switch tab happening

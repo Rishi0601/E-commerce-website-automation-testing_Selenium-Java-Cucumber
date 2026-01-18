@@ -1,0 +1,12 @@
+[INFO] 2024-05-24 11:35:40,113 utils.LoggerHandler info - Click on searchbar performed
+[INFO] 2024-05-24 11:35:40,179 utils.LoggerHandler info - Value entered in search
+[INFO] 2024-05-24 11:35:41,967 utils.LoggerHandler info - Click on search button performed
+[INFO] 2024-05-24 11:35:42,642 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 11:35:44,224 utils.LoggerHandler info - Click on Supplier List performed
+[INFO] 2024-05-24 11:35:45,570 utils.LoggerHandler info - Click on Consumer electronics performed
+[INFO] 2024-05-24 11:35:45,889 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 11:35:46,941 utils.LoggerHandler info - Click on ISO 9000 performed
+[INFO] 2024-05-24 11:35:46,971 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 11:35:47,378 utils.LoggerHandler info - Javascript scroll is working
+[ERROR] 2024-05-24 11:35:48,612 utils.LoggerHandler error - Click on Diamond Member is not working
+[INFO] 2024-05-24 11:35:48,708 utils.LoggerHandler info - Javascript scroll is working

@@ -1,0 +1,48 @@
+[INFO] 2024-05-24 06:23:01,773 utils.LoggerHandler info - Click on Search Bar performed
+[INFO] 2024-05-24 06:23:01,888 utils.LoggerHandler info - Value entered in wires
+[INFO] 2024-05-24 06:23:03,764 utils.LoggerHandler info - Click on Search button performed
+[INFO] 2024-05-24 06:23:03,893 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:23:04,173 utils.LoggerHandler info - verifed of keyword wires
+[INFO] 2024-05-24 06:23:06,607 utils.LoggerHandler info - Click on Page 2 performed
+[INFO] 2024-05-24 06:23:08,990 utils.LoggerHandler info - Click on Page 1 performed
+[INFO] 2024-05-24 06:23:09,014 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:23:09,083 utils.LoggerHandler info - pagination verifed
+[INFO] 2024-05-24 06:23:09,514 utils.LoggerHandler info - Javascript scroll is working
+[INFO] 2024-05-24 06:23:10,169 utils.LoggerHandler info - Click on First Product performed
+[INFO] 2024-05-24 06:23:10,564 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:10,593 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:12,689 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:23:12,735 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:23:16,016 utils.LoggerHandler info - Click on Search Bar performed
+[INFO] 2024-05-24 06:23:16,093 utils.LoggerHandler info - Value entered in values
+[INFO] 2024-05-24 06:23:17,970 utils.LoggerHandler info - Click on Search Icon performed
+[INFO] 2024-05-24 06:23:18,557 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:23:18,573 utils.LoggerHandler info - furniture validation completed
+[INFO] 2024-05-24 06:23:18,728 utils.LoggerHandler info - Click on More performed
+[INFO] 2024-05-24 06:23:18,963 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:23:18,997 utils.LoggerHandler info - 'Living Room Furinture' verified
+[INFO] 2024-05-24 06:23:20,797 utils.LoggerHandler info - Click on Website logo performed
+[INFO] 2024-05-24 06:23:21,394 utils.LoggerHandler info - Resetted SearchBar
+[INFO] 2024-05-24 06:23:25,172 utils.LoggerHandler info - Click on search Box performed
+[INFO] 2024-05-24 06:23:25,789 utils.LoggerHandler info - Value entered in search Box
+[INFO] 2024-05-24 06:23:27,355 utils.LoggerHandler info - Click on search Icon performed
+[INFO] 2024-05-24 06:23:28,182 utils.LoggerHandler info - Click on first item performed
+[INFO] 2024-05-24 06:23:28,284 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:28,304 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:29,495 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:23:30,681 utils.LoggerHandler info - Click on contact now performed
+[INFO] 2024-05-24 06:23:31,080 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:31,165 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:31,273 utils.LoggerHandler info - Switch tab happening
+[ERROR] 2024-05-24 06:23:39,624 utils.LoggerHandler error - Click on Contact Now is not working
+[INFO] 2024-05-24 06:23:39,648 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:39,690 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:39,763 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:23:40,364 utils.LoggerHandler info - Value entered in content
+[INFO] 2024-05-24 06:23:40,688 utils.LoggerHandler info - Value entered in email
+[INFO] 2024-05-24 06:23:41,054 utils.LoggerHandler info - Click on Send Inquiry working performed
+[INFO] 2024-05-24 06:23:41,469 utils.LoggerHandler info - Value entered in full name
+[INFO] 2024-05-24 06:23:41,652 utils.LoggerHandler info - Value entered in company name
+[INFO] 2024-05-24 06:23:41,814 utils.LoggerHandler info - Value entered in contact info
+[INFO] 2024-05-24 06:23:42,157 utils.LoggerHandler info - Value entered in website field
+[INFO] 2024-05-24 06:23:42,399 utils.LoggerHandler info - Click on Send Inquiry performed

@@ -1,0 +1,58 @@
+[INFO] 2024-05-24 06:20:14,894 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:19,387 utils.LoggerHandler info - Click on Manufacturing & Processing Machinery performed
+[INFO] 2024-05-24 06:20:19,491 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:21,705 utils.LoggerHandler info - Click on Consumer Electronics performed
+[INFO] 2024-05-24 06:20:21,758 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:23,500 utils.LoggerHandler info - Click on Industrial Equipment & Components performed
+[INFO] 2024-05-24 06:20:23,566 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:25,565 utils.LoggerHandler info - Click on Electrical Electronics performed
+[INFO] 2024-05-24 06:20:25,593 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:27,381 utils.LoggerHandler info - Click on Construction & Decoration performed
+[INFO] 2024-05-24 06:20:27,411 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:29,158 utils.LoggerHandler info - Click on Light Industry & Daily Use performed
+[INFO] 2024-05-24 06:20:29,190 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:30,966 utils.LoggerHandler info - Click on Auto, Motorcycle parts & Accessories performed
+[INFO] 2024-05-24 06:20:30,988 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:32,763 utils.LoggerHandler info - Click on Apparel & Accessories performed
+[INFO] 2024-05-24 06:20:32,790 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:34,497 utils.LoggerHandler info - Click on Lights & Lighting performed
+[INFO] 2024-05-24 06:20:34,523 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:37,279 utils.LoggerHandler info - Click on Sporting goods & Recreation performed
+[INFO] 2024-05-24 06:20:37,321 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:42,176 utils.LoggerHandler info - Click on Sign In performed
+[INFO] 2024-05-24 06:20:42,382 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:43,366 utils.LoggerHandler info - Click on Spanish performed
+[INFO] 2024-05-24 06:20:43,392 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:43,686 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:44,492 utils.LoggerHandler info - Click on French performed
+[INFO] 2024-05-24 06:20:44,513 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:44,717 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:45,591 utils.LoggerHandler info - Click on Deutsch performed
+[INFO] 2024-05-24 06:20:45,612 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:45,783 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:46,731 utils.LoggerHandler info - Click on Russian performed
+[INFO] 2024-05-24 06:20:46,767 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:46,958 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:47,888 utils.LoggerHandler info - Click on Japanese performed
+[INFO] 2024-05-24 06:20:47,905 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:48,083 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:48,865 utils.LoggerHandler info - Click on English performed
+[INFO] 2024-05-24 06:20:48,886 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:51,979 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:52,893 utils.LoggerHandler info - Click on Join free performed
+[INFO] 2024-05-24 06:20:52,915 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:53,107 utils.LoggerHandler info - Click on Next button performed
+[INFO] 2024-05-24 06:20:54,676 utils.LoggerHandler info - Click on Sign In Now performed
+[INFO] 2024-05-24 06:20:54,708 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:55,859 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:20:56,458 utils.LoggerHandler info - Click on Join Free performed
+[INFO] 2024-05-24 06:20:56,684 utils.LoggerHandler info - Value entered in Email
+[INFO] 2024-05-24 06:20:56,976 utils.LoggerHandler info - Javascript click on I agree checkbox performed
+[INFO] 2024-05-24 06:20:57,597 utils.LoggerHandler info - Click on next button performed
+[INFO] 2024-05-24 06:20:57,759 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:58,441 utils.LoggerHandler info - Click on Click on Sign in working performed
+[INFO] 2024-05-24 06:20:58,530 utils.LoggerHandler info - Value entered in Username
+[INFO] 2024-05-24 06:20:58,641 utils.LoggerHandler info - Value entered in Password
+[INFO] 2024-05-24 06:20:59,648 utils.LoggerHandler info - Javascript click on Click on Sign in working performed
+[INFO] 2024-05-24 06:20:59,706 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:20:59,846 utils.LoggerHandler info - Click on login button performed

@@ -1,0 +1,57 @@
+[INFO] 2024-05-24 06:22:00,954 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:22:01,705 utils.LoggerHandler info - Click on New User Guide performed
+[INFO] 2024-05-24 06:22:01,778 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:01,860 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:01,884 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:07,006 utils.LoggerHandler info - Hovering on buyer and clicking on New User Guide
+[INFO] 2024-05-24 06:22:07,041 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:07,066 utils.LoggerHandler info - Verify the url of current page
+[INFO] 2024-05-24 06:22:08,386 utils.LoggerHandler info - Click on back button performed
+[INFO] 2024-05-24 06:22:09,462 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:22:09,693 utils.LoggerHandler info - Click on Audited Suppliers Report performed
+[INFO] 2024-05-24 06:22:09,866 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:09,896 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:09,984 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:18,611 utils.LoggerHandler info - Hovering on buyer and clicking on Audited Suppliers Report
+[INFO] 2024-05-24 06:22:18,648 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:18,687 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:18,699 utils.LoggerHandler info - Verify the url of current page
+[INFO] 2024-05-24 06:22:19,694 utils.LoggerHandler info - Click on back button performed
+[INFO] 2024-05-24 06:22:19,964 utils.LoggerHandler info - Hover actions are performed
+[INFO] 2024-05-24 06:22:20,789 utils.LoggerHandler info - Click on Meet Suppliers performed
+[INFO] 2024-05-24 06:22:20,899 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:20,976 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:21,068 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:21,163 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:26,653 utils.LoggerHandler info - Hovering on buyer and clicking on Meet Suppliers
+[INFO] 2024-05-24 06:22:26,669 utils.LoggerHandler info - Verify the url of current page
+[INFO] 2024-05-24 06:22:27,709 utils.LoggerHandler info - Click on back button performed
+[INFO] 2024-05-24 06:22:31,108 utils.LoggerHandler info - Click on search bar performed
+[INFO] 2024-05-24 06:22:31,185 utils.LoggerHandler info - Value entered in search bar
+[INFO] 2024-05-24 06:22:33,284 utils.LoggerHandler info - Javascript click on search button performed
+[INFO] 2024-05-24 06:22:34,058 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:34,992 utils.LoggerHandler info - Click on more performed
+[INFO] 2024-05-24 06:22:37,585 utils.LoggerHandler info - Click on striplight performed
+[INFO] 2024-05-24 06:22:39,265 utils.LoggerHandler info - Click on Contact Now performed
+[INFO] 2024-05-24 06:22:39,393 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:39,491 utils.LoggerHandler info - Switch tab happening
+[INFO] 2024-05-24 06:22:41,592 utils.LoggerHandler info - Value entered in content
+[INFO] 2024-05-24 06:22:42,066 utils.LoggerHandler info - Value entered in email
+[INFO] 2024-05-24 06:22:42,510 utils.LoggerHandler info - Click on Send Inquiry working performed
+[INFO] 2024-05-24 06:22:42,874 utils.LoggerHandler info - Value entered in full name
+[INFO] 2024-05-24 06:22:43,072 utils.LoggerHandler info - Value entered in company name
+[INFO] 2024-05-24 06:22:43,266 utils.LoggerHandler info - Value entered in contact info
+[INFO] 2024-05-24 06:22:43,474 utils.LoggerHandler info - Value entered in website field
+[INFO] 2024-05-24 06:22:43,707 utils.LoggerHandler info - Click on Send Inquiry performed
+[INFO] 2024-05-24 06:22:47,009 utils.LoggerHandler info - Click on searchbar performed
+[INFO] 2024-05-24 06:22:47,091 utils.LoggerHandler info - Value entered in search
+[INFO] 2024-05-24 06:22:49,379 utils.LoggerHandler info - Click on search button performed
+[INFO] 2024-05-24 06:22:50,160 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:52,361 utils.LoggerHandler info - Click on Supplier List performed
+[INFO] 2024-05-24 06:22:54,317 utils.LoggerHandler info - Click on Consumer electronics performed
+[INFO] 2024-05-24 06:22:54,468 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:56,179 utils.LoggerHandler info - Click on ISO 9000 performed
+[INFO] 2024-05-24 06:22:56,279 utils.LoggerHandler info - Text is retrieved
+[INFO] 2024-05-24 06:22:56,726 utils.LoggerHandler info - Javascript scroll is working
+[ERROR] 2024-05-24 06:22:58,115 utils.LoggerHandler error - Click on Diamond Member is not working
+[INFO] 2024-05-24 06:22:58,207 utils.LoggerHandler info - Javascript scroll is working
